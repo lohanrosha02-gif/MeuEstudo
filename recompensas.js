@@ -164,3 +164,22 @@
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",next,{once:true});else next();
 })();
+
+/* Assinatura institucional: não altera progresso, recompensas ou dados locais. */
+(function () {
+  function addFlloroSignature() {
+    const target = document.querySelector(".sidebar .brand > div");
+    if (!target || target.querySelector(".flloro-group-signature")) return;
+    const signature = document.createElement("span");
+    signature.className = "flloro-group-signature";
+    signature.style.cssText = "display:block;font-family:inherit;font-size:11px;line-height:1.5;font-weight:400;color:inherit;opacity:.78;margin-top:4px;letter-spacing:0;text-transform:none";
+    signature.append("Uma marca ");
+    const name = document.createElement("strong");
+    name.style.cssText = "font-family:inherit;font-size:inherit;font-weight:650;color:inherit;text-transform:none";
+    name.textContent = "Flloro Group";
+    signature.append(name);
+    target.append(signature);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addFlloroSignature, {once:true});
+  else addFlloroSignature();
+})();
