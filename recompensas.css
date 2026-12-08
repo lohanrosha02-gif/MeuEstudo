@@ -163,3 +163,20 @@ body[data-me-theme="lilas"] .reward-categories button.active,
 body[data-me-theme="lilas"] .reward-nav button.active{background:#eaf6e2!important;color:#3e6a28!important}
 body[data-me-theme="lilas"] .reward-daily{background:#f5faf2!important;color:#30432e!important;border-color:#e2e9de!important}
 body[data-me-theme="lilas"] input{accent-color:#78aa44}
+
+/* Flloro Group — paleta oficial; preserva os temas adquiridos na loja. */
+body:not([data-me-theme]),body[data-me-theme="lilas"]{--reward-accent:#a855f7;--reward-accent-dark:#7c3aed;--reward-soft:#2b1d3c;--reward-hero:#17121f;--reward-hero-to:#2a173d;--reward-page:#09090b;--reward-fg:#f5f3fa;background:#09090b!important;color:#f5f3fa!important;color-scheme:dark;accent-color:#a855f7}
+body[data-me-theme="lilas"] :is(.sidebar,.topbar,.topics,.study,.sidebar-bottom,.reader-card,.learning-card,.visual-roadmap,.visual-lesson-card,.practice-card,.reward-dialog,.reward-item,.reward-sidebar,.reward-header,.reward-nav,.reward-wallet,.reward-daily,.original-card,.library-panel,.library-list,.library-page-text){background:#141416!important;color:#f5f3fa!important;border-color:#302a3b!important}
+body[data-me-theme="lilas"] :is(.reader-intro,.lesson-banner,.visual-welcome,.visual-cta,.practice-intro,.reader-next,.reader-modes,.practice-modes,.reader-tool,.visual-control,.option,.visual-outline-item,.reward-sidebar button,.reward-categories button,.concept-note,.concept-definition,.concept-numbered,.concept-list-item,.concept-example,.study-note,.study-example,.original-choice,.library-file,.practice-option:not(.correct):not(.wrong),.choice-letter,.subject .emoji,.step-controls button,.visual-navigation button,.practice-nav-btn:not(.primary),.reward-rule,.library-top,.library-tools input,.library-tools select,.original-filters input,.original-filters select){background:#1e1b25!important;color:#e9e3ef!important;border-color:#40354e!important}
+body[data-me-theme="lilas"] :is(.hero,.reward-saldo){background:linear-gradient(120deg,#181321,#21172f)!important;color:#f5f3fa!important;border-color:#40354e!important}
+body[data-me-theme="lilas"] :is(.hero h1,.hero p,.hero h1 span,.hero .eyebrow,.hero-stats span,.hero-acervo span,.brand strong,.toolbar h2,.study-head h2,.reader-copy p,.lesson-text .reader-paragraph,.visual-content,.concept-prose,.reward-header h2,.reward-item h4,.reward-rule strong,.reader-card-heading h3,.learning-card-title h3,.visual-lesson-card h3,.visual-lesson-card h4,.practice-card h3,.original-card h3){color:#f5f3fa!important}
+body[data-me-theme="lilas"] :is(.logo,.action,.practice-nav-btn.primary,.reward-open,.reward-item-footer button:not(:disabled),.hero-acervo button,.visual-next,.step-next){background:#7c3aed!important;color:#fff!important;border-color:#a855f7!important}
+body[data-me-theme="lilas"] :is(.tab.active,.brand em,.section-title,.card-label,.visual-percent strong){color:#c084fc!important;border-color:#a855f7!important}
+body[data-me-theme="lilas"] :is(.topic.active,.subject.active,.subject.active .emoji,.option.selected,.visual-outline-item.is-selected,.reward-categories button.active,.reward-nav button.active){background:#2b1d3c!important;color:#e9d5ff!important;border-color:#a855f7!important}
+body[data-me-theme="lilas"] :is(.progress-track div,.visual-progress span,.practice-progress-track div,.reward-track i){background:#a855f7!important}
+body[data-me-theme="lilas"] :is(.topic,.subject,.brand small,.side-label,.top-title,.reader-card small,.visual-lesson-card small){color:#c0b8ca}
+body[data-me-theme="lilas"] :is(input:not([type=checkbox]):not([type=radio]),select,textarea){background:#1e1b25!important;color:#f5f3fa!important;border-color:#40354e!important}
+body[data-me-theme="lilas"] input{accent-color:#a855f7}
+body[data-me-theme="lilas"] .practice-option.correct{background:#16362d!important;color:#a7f3d0!important;border-color:#39846d!important}
+body[data-me-theme="lilas"] .practice-option.wrong{background:#3a1d2a!important;color:#fecdd3!important;border-color:#a44862!important}
+body[data-me-theme="lilas"] .brand small b{color:#c084fc}
